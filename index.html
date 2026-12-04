@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EDUSEX, plataforma educativa del CECyTEM Villa Victoria">
+    <title>EDUSEX | Educación, Prevención y Bienestar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo" onclick="inicio()">
+        <span class="logo-icon">E</span>
+        <span>EDU<span class="rosa">SEX</span></span>
+    </a>
+
+    <button class="menu-btn" onclick="menu()">☰</button>
+
+    <nav id="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#temas">Temas</a>
+        <button class="nav-button" onclick="mostrarAcceso()">Ingresar</button>
+    </nav>
+</header>
+
+<main>
+
+<!-- INICIO -->
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <span class="etiqueta">CECyTEM · VILLA VICTORIA</span>
+        <h1>Conoce, aprende<br>y <span class="rosa">decide.</span></h1>
+        <p>
+            Un espacio educativo para informarte, resolver tus dudas
+            y tomar decisiones responsables sobre la salud sexual
+            y reproductiva.
+        </p>
+        <label>Enlace del recurso (opcional)</label>
+<input type="url" id="recurso-enlace" placeholder="https://...">
+
+<button class="btn-principal" onclick="publicarRecurso()">
+    Publicar recurso
+</button>
+
+<p id="recurso-mensaje" class="mensaje"></p>
+            Explorar EDUSEX →
+        </button>
+    </div>
+
+    <div class="hero-card">
+        <div class="circulo">✦</div>
+        <h2>Tu información,<br>tu bienestar.</h2>
+        <p>Informarte también es prevenir.</p>
+    </div>
+</section>
+
+<!-- NOSOTROS -->
+<section class="nosotros" id="nosotros">
+    <span class="etiqueta">CONÓCENOS</span>
+    <h2>¿Qué es EDUSEX?</h2>
+    <p>
+        EDUSEX es una plataforma educativa de apoyo juvenil que busca
+        brindar información clara, responsable y accesible sobre
+        salud sexual y reproductiva. Su propósito es fomentar el
+        aprendizaje, la prevención, el autocuidado y la toma de
+        decisiones informadas mediante contenidos educativos,
+        materiales de consulta y herramientas de orientación.
+    </p>
+
+    <div class="mensaje-destacado">
+        <h3>Infórmate, aprende y decide.</h3>
+        <p>Un espacio para resolver dudas y acceder a información educativa de manera responsable.</p>
+    </div>
+</section>
+
+<!-- TEMAS -->
+<section class="temas" id="temas">
+    <span class="etiqueta">CONOCE NUESTRA PLATAFORMA</span>
+    <h2>Explora EDUSEX</h2>
+    <p>Selecciona el apartado que deseas consultar.</p>
+
+    <div class="temas-grid">
+        <article class="tema">
+            <span>📖</span>
+            <h3>Información general</h3>
+            <p>Aprende sobre salud sexual, prevención, bienestar y decisiones informadas.</p>
+            <button onclick="mostrarAcceso()">Consultar información →</button>
+        </article>
+
+        <article class="tema">
+            <span>💗</span>
+            <h3>Métodos anticonceptivos</h3>
+            <p>Conoce diferentes métodos anticonceptivos, sus características y su importancia.</p>
+            <button onclick="mostrarAcceso()">Explorar métodos →</button>
+        </article>
+
+        <article class="tema">
+            <span>🏥</span>
+            <h3>Centros de apoyo</h3>
+            <p>Encuentra instituciones y recursos de orientación y atención.</p>
+            <button onclick="mostrarAcceso()">Consultar directorio →</button>
+        </article>
+
+        <article class="tema">
+            <span>❓</span>
+            <h3>Preguntas frecuentes</h3>
+            <p>Consulta respuestas a dudas generales sobre salud sexual y reproductiva.</p>
+            <button onclick="mostrarAcceso()">Ver preguntas →</button>
+        </article>
+
+        <article class="tema">
+            <span>📚</span>
+            <h3>Material informativo</h3>
+            <p>Consulta folletos, trípticos, carteles y otros recursos educativos.</p>
+            <button onclick="mostrarAcceso()">Consultar materiales →</button>
+        </article>
+
+        <article class="tema">
+            <span>📢</span>
+            <h3>Campañas</h3>
+            <p>Conoce las campañas y actividades de información y prevención.</p>
+            <button onclick="mostrarAcceso()">Ver campañas →</button>
+        </article>
+
+        <article class="tema">
+            <span>🤖</span>
+            <h3>Chatbot EDUSEX</h3>
+            <p>Una herramienta interactiva para consultar dudas y recibir orientación educativa.</p>
+            <button onclick="mostrarAcceso()">Abrir chatbot →</button>
+        </article>
+
+        <article class="tema">
+            <span>🏛️</span>
+            <h3>Información oficial SEP</h3>
+            <p>Consulta documentos y materiales institucionales.</p>
+            <button onclick="window.open('https://www.gob.mx/sep','_blank')">Consultar documentos →</button>
+        </article>
+
+        <article class="tema">
+            <span>💻</span>
+            <h3>Conoce nuestro proyecto</h3>
+            <p>Descubre el desarrollo de EDUSEX y el trabajo realizado por el equipo.</p>
+            <button onclick="mostrarAcceso()">Conocer proyecto →</button>
+        </article>
+    </div>
+</section>
+
+<!-- ACCESO -->
+<section class="acceso" id="acceso">
+    <span class="etiqueta">PLATAFORMA EDUCATIVA</span>
+    <h2>Bienvenido/a a EDUSEX</h2>
+    <p>Selecciona el tipo de acceso que deseas utilizar.</p>
+
+    <div class="acceso-grid">
+        <article class="acceso-card">
+            <span class="acceso-icon">🛡️</span>
+            <h3>Administrador</h3>
+            <p>Gestiona los contenidos, recursos y comentarios de EDUSEX.</p>
+            <button onclick="mostrarFormulario('admin')">Ingresar como administrador →</button>
+        </article>
+
+        <article class="acceso-card">
+            <span class="acceso-icon">👤</span>
+            <h3>Usuario</h3>
+            <p>Consulta materiales educativos, información y recursos disponibles.</p>
+            <button onclick="mostrarFormulario('usuario')">Ingresar como usuario →</button>
+        </article>
+    </div>
+</section>
+
+<!-- VENTANA DE AUTENTICACIÓN -->
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <button class="cerrar" onclick="cerrarModal()">✕</button>
+
+        <div id="form-admin" class="formulario oculto">
+            <span class="logo-icon">E</span>
+            <h2>EDUSEX</h2>
+            <p>Panel de administración</p>
+
+            <label>Correo electrónico</label>
+            <input type="email" id="admin-correo" placeholder="Correo del administrador">
+
+            <label>Contraseña</label>
+            <input type="password" id="admin-password" placeholder="Ingresa tu contraseña">
+
+            <button class="btn-principal ancho" onclick="loginAdmin()">Iniciar sesión</button>
+            <p id="admin-mensaje" class="mensaje"></p>
+            <button class="enlace" onclick="recuperarAdmin()">¿Olvidaste tu contraseña?</button>
+        </div>
+
+        <div id="form-usuario" class="formulario oculto">
+            <span class="logo-icon">E</span>
+            <h2>¡Hola de nuevo!</h2>
+            <p>Inicia sesión en tu cuenta EDUSEX.</p>
+
+            <label>Nombre completo</label>
+            <input type="text" id="usuario-nombre" placeholder="Escribe tu nombre completo">
+
+            <label>Contraseña</label>
+            <input type="password" id="usuario-password" placeholder="Tu contraseña">
+
+            <button class="btn-principal ancho" onclick="loginUsuario()">Iniciar sesión</button>
+            <p id="usuario-mensaje" class="mensaje"></p>
+            <p>¿Todavía no tienes cuenta?</p>
+            <button class="enlace" onclick="mostrarRegistro()">Crear una cuenta</button>
+        </div>
+
+        <div id="form-registro" class="formulario oculto">
+            <span class="logo-icon">E</span>
+            <h2>Crear una cuenta</h2>
+            <p>Regístrate para ingresar a EDUSEX.</p>
+
+            <label>Nombre completo</label>
+            <input type="text" id="registro-nombre" placeholder="Nombre completo">
+
+            <label>Correo electrónico</label>
+            <input type="email" id="registro-correo" placeholder="Correo electrónico">
+
+            <label>Contraseña</label>
+            <input type="password" id="registro-password" placeholder="Crea una contraseña">
+
+            <label>Confirmar contraseña</label>
+            <input type="password" id="registro-confirmar" placeholder="Repite tu contraseña">
+
+            <button class="btn-principal ancho" onclick="registrarUsuario()">Crear cuenta</button>
+            <p id="registro-mensaje" class="mensaje"></p>
+            <button class="enlace" onclick="mostrarFormulario('usuario')">Volver al inicio de sesión</button>
+        </div>
+    </div>
+</div>
+
+<!-- ESPACIO PERSONAL DEL USUARIO -->
+<section id="espacio-usuario" class="dashboard oculto">
+
+    <header class="dash-header">
+        <a href="#" class="logo">
+            <span class="logo-icon">E</span>
+            <span>EDUSEX</span>
+        </a>
+        <span>Mi espacio personal</span>
+        <button class="btn-secundario" onclick="cerrarSesion()">Cerrar sesión →</button>
+    </header>
+
+    <div class="bienvenida">
+        <span class="etiqueta">ESPACIO DEL USUARIO</span>
+        <h1>¡Hola, <span id="nombre-bienvenida"></span>! 💜</h1>
+        <p>
+            Te damos la bienvenida a tu espacio personal de EDUSEX.
+            Aquí encontrarás información educativa, materiales de apoyo,
+            orientación y recursos para conocer más sobre la salud sexual
+            y reproductiva.
+        </p>
+    </div>
+
+    <div class="contenido-dashboard">
+
+        <article class="panel-info">
+            <h2>¿Qué es EDUSEX? 💜</h2>
+            <p>
+                EDUSEX es una plataforma educativa de apoyo juvenil que
+                busca brindar información clara, responsable y accesible
+                sobre salud sexual y reproductiva. Su propósito es fomentar
+                el aprendizaje, la prevención, el autocuidado y la toma
+                de decisiones informadas mediante contenidos educativos,
+                materiales de consulta y herramientas de orientación.
+            </p>
+            <div class="mensaje-destacado">
+                <h3>Infórmate, aprende y decide.</h3>
+                <p>Un espacio para resolver dudas, conocer recursos y acceder a información educativa de manera responsable.</p>
+            </div>
+        </article>
+
+        <h2 class="titulo-seccion">Explora EDUSEX</h2>
+        <p class="subtitulo">Selecciona el apartado que deseas consultar.</p>
+
+        <div class="temas-grid">
+            <article class="tema">
+                <span>📖</span>
+                <h3>Información general</h3>
+                <p>Aprende sobre salud sexual, prevención y bienestar.</p>
+                <button onclick="abrirSeccion('general')">Consultar información →</button>
+            </article>
+
+            <article class="tema">
+                <span>💗</span>
+                <h3>Métodos anticonceptivos</h3>
+                <p>Conoce diferentes métodos y sus características.</p>
+                <button onclick="abrirSeccion('metodos')">Explorar métodos →</button>
+            </article>
+
+            <article class="tema">
+                <span>🏥</span>
+                <h3>Centros de apoyo</h3>
+                <p>Encuentra instituciones de orientación y atención.</p>
+                <button onclick="abrirSeccion('centros')">Consultar directorio →</button>
+            </article>
+
+            <article class="tema">
+                <span>❓</span>
+                <h3>Preguntas frecuentes</h3>
+                <p>Resuelve dudas educativas.</p>
+                <button onclick="abrirSeccion('preguntas')">Ver preguntas →</button>
+            </article>
+
+            <article class="tema">
+                <span>📚</span>
+                <h3>Material informativo</h3>
+                <p>Consulta recursos educativos.</p>
+                <button onclick="abrirSeccion('material')">Consultar materiales →</button>
+            </article>
+
+            <article class="tema">
+                <span>📢</span>
+                <h3>Campañas</h3>
+                <p>Conoce actividades de información y prevención.</p>
+                <button onclick="abrirSeccion('campanas')">Ver campañas →</button>
+            </article>
+
+            <article class="tema">
+                <span>🤖</span>
+                <h3>Chatbot EDUSEX</h3>
+                <p>Consulta dudas y recibe orientación educativa.</p>
+                <button onclick="abrirSeccion('chatbot')">Abrir chatbot →</button>
+            </article>
+
+            <article class="tema">
+                <span>🏛️</span>
+                <h3>Información oficial SEP</h3>
+                <p>Consulta documentos institucionales.</p>
+                <button onclick="abrirSeccion('sep')">Consultar documentos →</button>
+            </article>
+
+            <article class="tema">
+                <span>💻</span>
+                <h3>Conoce nuestro proyecto</h3>
+                <p>Descubre el trabajo realizado por el equipo.</p>
+                <button onclick="abrirSeccion('proyecto')">Conocer proyecto →</button>
+            </article>
+        </div>
+
+        <!-- CONTENIDO DINÁMICO -->
+        <article id="contenido-seccion" class="panel-info oculto">
+            <button class="btn-secundario" onclick="volverDashboard()">← Volver</button>
+            <div id="contenido-dinamico"></div>
+        </article>
+
+        <!-- COMENTARIOS -->
+        <article class="panel-info">
+            <h2>Comentarios de la comunidad</h2>
+            <p>Comparte tu opinión sobre EDUSEX.</p>
+
+            <label>Escribe tu comentario</label>
+            <textarea id="nuevo-comentario" placeholder="Escribe aquí tu opinión..."></textarea>
+            <button class="btn-principal" onclick="publicarComentario()">Publicar comentario</button>
+            <div id="lista-comentarios"></div>
+        </article>
+
+        <!-- PERFIL -->
+        <article class="panel-info">
+            <div class="perfil-titulo">
+                <span class="acceso-icon">👤</span>
+                <div>
+                    <h2>Mi perfil</h2>
+                    <p>Información de tu cuenta personal.</p>
+                </div>
+            </div>
+
+            <div class="dato-perfil">
+                <strong>Nombre completo</strong>
+                <p id="perfil-nombre"></p>
+            </div>
+
+            <div class="dato-perfil">
+                <strong>Correo electrónico</strong>
+                <p id="perfil-correo"></p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- ADMINISTRADOR -->
+<section id="panel-admin" class="dashboard oculto">
+    <header class="dash-header">
+        <a href="#" class="logo"><span class="logo-icon">E</span> EDUSEX</a>
+        <span>Panel de administración</span>
+        <button class="btn-secundario" onclick="cerrarSesion()">Cerrar sesión</button>
+    </header>
+
+    <div class="contenido-dashboard">
+        <div class="bienvenida admin-bienvenida">
+            <span class="etiqueta">ADMINISTRACIÓN</span>
+            <h1>Panel de control EDUSEX</h1>
+            <p>Gestiona los recursos educativos de la plataforma.</p>
+        </div>
+
+        <article class="panel-info">
+            <h2>Publicar recurso educativo</h2>
+            <label>Título del recurso</label>
+            <input type="text" id="recurso-titulo" placeholder="Título">
+            <label>Descripción</label>
+            <textarea id="recurso-descripcion" placeholder="Descripción del recurso"></textarea>
+            <label>Categoría</label>
+            <select id="recurso-categoria">
+                <option>Información general</option>
+                <option>Métodos anticonceptivos</option>
+                <option>Material informativo</option>
+                <option>Campañas</option>
+            </select>
+            <button class="btn-principal" onclick="agregarRecurso()">Publicar recurso</button>
+        </article>
+
+        <article class="panel-info">
+            <h2>Recursos publicados</h2>
+            <div id="lista-admin"></div>
+        </article>
+
+        <article class="panel-info">
+            <h2>Comentarios de usuarios</h2>
+            <div id="comentarios-admin"></div>
+        </article>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <h2>EDUSEX</h2>
+    <p>Educación · Prevención · Bienestar</p>
+    <p>Proyecto educativo del CECyTEM Villa Victoria.</p>
+    <small>© 2026 EDUSEX. Todos los derechos reservados.</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="funciones.js"></script>
+</body>
+</html>
